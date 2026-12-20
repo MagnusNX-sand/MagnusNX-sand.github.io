@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover, make, and share thoughtful 3D-printable designs with X-sand 3D Space."
+    />
+    <title>X-sand 3D Space — Make room for imagination</title>
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="X-sand 3D Space home">
+        <img class="brand-mark" src="logo.png" alt="" />
+        <span class="brand-name">X-sand <span>3D SPACE</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#discover">Explore</a>
+        <a class="nav-link" href="#collections">Collections</a>
+        <a class="nav-link" href="#community">Community</a>
+        <button class="nav-link your-models-nav" data-view-your-models>Your models</button>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-shortcut" aria-label="Focus search" title="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m15.4 15.4 4.1 4.1"></path></svg>
+        </button>
+        <button class="button button-outline header-your-models" data-view-your-models aria-pressed="false">Your models</button>
+        <button class="button button-dark header-upload" data-open-upload>Upload model <span>↗</span></button>
+        <span class="account-name" id="account-name" hidden></span>
+        <button class="button button-outline account-button" id="account-button">Log in</button>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> A space for makers</div>
+          <h1 id="hero-title">Make room<br />for <span>imagination.</span></h1>
+          <p class="hero-description">
+            Find your next favorite print. Share what you make. A little more
+            inspiration for everything you bring to life.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark button-large" href="#discover">Explore models <span>↗</span></a>
+            <button class="text-button" data-open-upload>Share your work <span>→</span></button>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span>J</span><span>M</span><span>A</span><span>+</span>
+            </div>
+            <p><strong>12,400+</strong> makers creating together</p>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Sculptural 3D printed objects in a monochrome studio">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-label label-top"><span class="label-dot"></span> OBJECT STUDY № 014</div>
+          <div class="hero-vase vase-back"><span></span></div>
+          <div class="hero-vase vase-front"><span></span></div>
+          <div class="hero-sculpture">
+            <div class="sculpture-ring ring-a"></div>
+            <div class="sculpture-ring ring-b"></div>
+            <div class="sculpture-core"></div>
+          </div>
+          <div class="hero-platform platform-back"></div>
+          <div class="hero-platform platform-front"></div>
+          <div class="art-label label-bottom">FORM / FUNCTION / FEELING</div>
+          <div class="hero-number">01<span>—</span>04</div>
+        </div>
+        <div class="hero-bottom">
+          <span>DESIGNED TO BE MADE</span>
+          <span>SCROLL TO DISCOVER <b>↓</b></span>
+          <span>EST. FOR THE CURIOUS</span>
+        </div>
+      </section>
+
+      <section class="discover section-wrap" id="discover" aria-labelledby="discover-title">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> The good stuff</div>
+            <h2 id="discover-title">Find your next <span>print.</span></h2>
+          </div>
+          <a class="text-button desktop-link" href="#model-grid">Browse all models <span>→</span></a>
+        </div>
+
+        <div class="discover-toolbar">
+          <div class="category-list" role="group" aria-label="Filter models by category">
+            <button class="category-chip active" data-category="All">All models <span id="all-model-count">00</span></button>
+            <button class="category-chip" data-category="Home">Home & living</button>
+            <button class="category-chip" data-category="Desk">Desk setup</button>
+            <button class="category-chip" data-category="Tools">Tools</button>
+            <button class="category-chip" data-category="Art">Art & objects</button>
+          </div>
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m15.4 15.4 4.1 4.1"></path></svg>
+            <input id="model-search" type="search" placeholder="Search designs..." aria-label="Search designs" />
+            <span class="search-key">⌘ K</span>
+          </label>
+        </div>
+
+        <div class="model-grid" id="model-grid" aria-live="polite"></div>
+        <p class="empty-state" hidden>No designs found. Try another search or category.</p>
+        <div class="load-more-wrap">
+          <button class="button button-outline" id="load-more">Explore more designs <span>↓</span></button>
+          <p>Fresh ideas, made by makers like you.</p>
+        </div>
+      </section>
+
+      <section class="feature-banner" id="collections">
+        <div class="feature-topline"><span>GOOD IDEAS DESERVE TO BE SHARED</span><span>02 / 04</span></div>
+        <div class="feature-content">
+          <div class="feature-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> Your work, out in the world</div>
+            <h2>Make something<br />worth <span>passing on.</span></h2>
+            <p>Every great print starts with a curious mind. Put your designs out there and give someone else their next “I made that” moment.</p>
+            <button class="button button-light button-large" data-open-upload>Upload model <span>↗</span></button>
+          </div>
+          <div class="feature-visual" aria-hidden="true">
+            <div class="feature-ring"></div>
+            <div class="feature-block block-one"></div>
+            <div class="feature-block block-two"></div>
+            <div class="feature-sphere"></div>
+            <div class="feature-base"></div>
+            <span class="visual-caption">DESIGN / 001</span>
+          </div>
+        </div>
+        <div class="feature-bottomline"><span>BUILT BY THE COMMUNITY</span><span>MADE FOR THE MAKING</span></div>
+      </section>
+
+      <section class="community section-wrap" id="community">
+        <div class="community-mark" aria-hidden="true"><span>×</span></div>
+        <div class="community-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> The people behind the prints</div>
+          <h2>Better made <span>together.</span></h2>
+          <p>Trade tips, find your people, and see what happens when good ideas get shared.</p>
+        </div>
+        <a class="button button-dark" href="#discover">Meet the community <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="X-sand 3D Space home">
+        <img class="brand-mark" src="logo.png" alt="" />
+        <span class="brand-name">X-sand <span>3D SPACE</span></span>
+      </a>
+      <p>Made for the curious. © 2025 X-sand 3D Space</p>
+      <div class="footer-links"><a href="#discover">Explore</a><a href="#collections">Collections</a><a href="#community">Community</a></div>
+    </footer>
+
+    <dialog class="upload-dialog" id="upload-dialog" aria-labelledby="upload-title">
+      <button class="dialog-close" aria-label="Close dialog">×</button>
+      <div class="eyebrow"><span class="eyebrow-line"></span> Add to the space</div>
+      <h2 id="upload-title">Upload a <span>model.</span></h2>
+      <p>Add an STL file and a photo of your model. Uploads stay in this browser.</p>
+      <form id="upload-form">
+        <label>Design name<input name="name" required placeholder="e.g. The everyday desk hook" /></label>
+        <label>Category
+          <select name="category" required>
+            <option value="">Choose a category</option>
+            <option>Home</option><option>Desk</option><option>Tools</option><option>Art</option>
+          </select>
+        </label>
+        <label>STL file (required)<input name="file" type="file" accept=".stl,model/stl,application/sla" required /></label>
+        <label>Model photo (required)<input name="photo" type="file" accept="image/*" required /></label>
+        <div class="photo-preview" id="photo-preview">
+          <span>Photo preview</span>
+          <img alt="Preview of the model photo" hidden />
+        </div>
+        <p class="form-message" id="upload-message" role="status" aria-live="polite"></p>
+        <button class="button button-dark button-large" id="submit-model" type="submit" disabled>Upload model <span>↑</span></button>
+      </form>
+    </dialog>
+    <dialog class="upload-dialog" id="login-dialog" aria-labelledby="login-title">
+      <button class="dialog-close" aria-label="Close dialog">×</button>
+      <div class="eyebrow"><span class="eyebrow-line"></span> Your maker profile</div>
+      <h2 id="login-title">Log in to <span>your space.</span></h2>
+      <p>This preview saves your profile and models in this browser. Sign-in is not verified by a server.</p>
+      <form id="login-form">
+        <label>Your name<input name="name" autocomplete="name" required placeholder="e.g. Alex Maker" /></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label>
+        <p class="form-message" id="login-message" role="status" aria-live="polite"></p>
+        <button class="button button-dark button-large" type="submit">Continue on this device <span>→</span></button>
+      </form>
+    </dialog>
+    <dialog class="model-dialog" id="model-dialog" aria-labelledby="model-detail-title">
+      <button class="dialog-close" aria-label="Close dialog">×</button>
+      <div class="model-detail-art" id="model-detail-art"></div>
+      <div class="model-detail-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> Printable design</div>
+        <h2 id="model-detail-title"></h2>
+        <p id="model-detail-author"></p>
+        <p class="model-detail-category" id="model-detail-category"></p>
+        <button class="button button-dark button-large" id="download-model" type="button">Download file <span>↓</span></button>
+        <p class="download-note">STL file · Ready for your slicer</p>
+      </div>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
